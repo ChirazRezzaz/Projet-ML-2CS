@@ -1,0 +1,4 @@
+Choose a dataset to work with
+Describe the dataset
+Perform Data preprocessing (feature selection, handling outliers)
+Learning phase using different models (Logistic regression, KNN, decision tree, random forest, SVM, Naive Bayes)
